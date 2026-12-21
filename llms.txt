@@ -1,0 +1,31 @@
+# WP Contabilidade
+
+> Escritório de contabilidade brasileiro (CNPJ 57.727.107/0001-53) que oferece assessoria e consultoria contábil, regularização de empresas, declaração de Imposto de Renda e certificado digital, com atendimento online para empresas e pessoas de todo o Brasil.
+
+## Serviços
+- Assessoria e consultoria contábil: acompanhamento contábil para empresas manterem obrigações em dia e decidirem com segurança.
+- Regularização de empresas: alteração e regularização empresarial (consulte condições para abertura).
+- Imposto de Renda: organização de documentos e apoio na declaração de Imposto de Renda.
+- Certificado digital: orientação para emissão e renovação.
+
+## Diferenciais
+- Atendimento nacional (100% online)
+- Atendimento personalizado, comunicação clara
+- Soluções contábeis e empresariais integradas
+
+## Como contratar
+1. Contato pelo WhatsApp +55 33 99997-8932
+2. A equipe entende a necessidade
+3. Envio das orientações e próximos passos
+4. Acompanhamento contínuo
+
+## Contato
+- Site: https://wpcontabilidade.vercel.app/
+- WhatsApp/telefone: +55 33 99997-8932
+- E-mail: empresarial@wpcontabilidadegroup.com
+- Instagram: https://www.instagram.com/wpcontabil/
+
+## Perguntas frequentes
+- Atende empresas de outros estados? Sim, atendimento em todo o Brasil.
+- Ajuda na abertura de empresas? Oferece regularização empresarial; consulte as condições para abertura.
+- Posso contratar só o Imposto de Renda? Sim, consulte as condições pelo WhatsApp.
