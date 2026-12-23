@@ -277,4 +277,26 @@
       el.style.setProperty("--my", e.clientY - r.top + "px");
     }));
   }
+
+  /* ---------------- Mensagem de Natal (até 06/01/2027) ---------------- */
+  (() => {
+    const box = $("#xmas");
+    if (!box || new Date() > new Date("2027-01-06T23:59:59-03:00")) return;
+    try { if (sessionStorage.getItem("xmas2027")) return; } catch (e) {}
+    const close = () => {
+      box.classList.remove("is-open");
+      setTimeout(() => (box.hidden = true), 350);
+      try { sessionStorage.setItem("xmas2027", "1"); } catch (e) {}
+      document.removeEventListener("keydown", onKey);
+    };
+    const onKey = (e) => e.key === "Escape" && close();
+    setTimeout(() => {
+      box.hidden = false;
+      requestAnimationFrame(() => box.classList.add("is-open"));
+      $(".xmas__close", box).focus();
+      document.addEventListener("keydown", onKey);
+    }, 1200);
+    $$(".xmas__close, .xmas__ok", box).forEach((b) => b.addEventListener("click", close));
+    box.addEventListener("click", (e) => e.target === box && close());
+  })();
 })();
