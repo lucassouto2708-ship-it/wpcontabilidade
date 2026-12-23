@@ -610,6 +610,18 @@
     </defs>
   </svg>
 
+  <!-- Mensagem de Natal / Ano Novo (aparece até 06/01/2027; controlado em main.js) -->
+  <div class="xmas" id="xmas" role="dialog" aria-modal="true" aria-labelledby="xmas-title" hidden>
+    <div class="xmas__card">
+      <button class="xmas__close" type="button" aria-label="Fechar mensagem">&times;</button>
+      <img src="assets/natal-2027.webp" width="900" height="900" alt="Cartão de Natal da WP Contabilidade &amp; Assessoria: Feliz Natal e Feliz 2027!" loading="lazy" />
+      <div class="xmas__text">
+        <h2 id="xmas-title">Feliz Natal e um próspero 2027!</h2>
+        <p>Obrigado a todos os clientes e amigos pela confiança e por caminharem conosco em mais um ano. Juntos, construímos um futuro ainda maior!</p>
+        <button class="btn btn--tex btn--sm xmas__ok" type="button">Obrigado, equipe WP!</button>
+      </div>
+    </div>
+  </div>
   <script src="config.js"></script>
   <script src="main.js" defer></script>
 </body>
