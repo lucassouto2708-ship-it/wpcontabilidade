@@ -339,6 +339,11 @@ p{margin:0 0 1rem}
 .footer__bottom p{margin:0}
 .footer__bottom a{text-decoration:underline;text-underline-offset:2px}
 .footer__bottom a:hover{color:#fff}
+.footer__bottom .assina a{text-decoration:none}
+.assina b{font-weight:600;background:linear-gradient(100deg,#C9CBE8 40%,#ffffff 50%,#C9CBE8 60%) 100% 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:assina 5s linear infinite}
+.assina a:hover b{text-decoration:underline;text-decoration-color:#C9CBE8;text-underline-offset:3px}
+@keyframes assina{to{background-position:-150% 0}}
+@media (prefers-reduced-motion:reduce),print{.assina b{animation:none;background:none;color:inherit}}
 @media(max-width:767px){.footer{padding-bottom:84px}}
 
 /* ---------- Privacy dialog ---------- */
